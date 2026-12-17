@@ -16,3 +16,4 @@ __pycache__/
 # Build output
 *.tgz
 dist/
+uv.lock
