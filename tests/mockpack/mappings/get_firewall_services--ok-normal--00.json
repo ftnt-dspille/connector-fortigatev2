@@ -62,7 +62,7 @@
       "case_meta": {
         "config": {
           "address": "http://198.51.100.107",
-          "port": "33949",
+          "port": "36999",
           "api_key": "REDACTED",
           "vdom": "root",
           "url_block_policy": "default",
@@ -79,7 +79,7 @@
           "limit_reached": false,
           "matched_count": 96,
           "next_idx": 95,
-          "revision": "4203763c113d55cd8e2d43a9f51e19db",
+          "revision": "c781f366c46259cf89624184723da182",
           "results": [
             {
               "name": "text-d132d044",

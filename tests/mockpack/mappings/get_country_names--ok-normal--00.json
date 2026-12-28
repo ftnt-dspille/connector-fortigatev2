@@ -20,7 +20,7 @@
       "case_meta": {
         "config": {
           "address": "http://198.51.100.107",
-          "port": "33949",
+          "port": "36999",
           "api_key": "REDACTED",
           "vdom": "root",
           "url_block_policy": "default",

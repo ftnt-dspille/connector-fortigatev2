@@ -76,7 +76,35 @@
       "operation": "get_users",
       "case": "ok-normal",
       "kind": "success",
-      "params": {}
+      "params": {},
+      "capture": {
+        "MP_USER": "results.0.name"
+      }
+    },
+    {
+      "operation": "get_user_list_login_details",
+      "case": "ok-normal",
+      "kind": "success",
+      "params": {
+        "username": "$env:MP_USER"
+      }
+    },
+    {
+      "operation": "get_user_list_login_details",
+      "case": "ok-unknown-user",
+      "kind": "success",
+      "params": {
+        "username": "mockpack-no-such-user"
+      }
+    },
+    {
+      "operation": "get_entries_from_edl",
+      "case": "err-404",
+      "kind": "error",
+      "variant": "404",
+      "params": {
+        "mkey": "mockpack-no-such-edl"
+      }
     },
     {
       "operation": "get_system_events",

@@ -17,11 +17,11 @@
     },
     "jsonBody": {
       "http_method": "GET",
-      "size": 40,
+      "size": 41,
       "limit_reached": false,
-      "matched_count": 40,
-      "next_idx": 39,
-      "revision": "91c7e0fdb3875d1b88ed99b948573248",
+      "matched_count": 41,
+      "next_idx": 40,
+      "revision": "db5020ca1d755510821f8ad8be0b1dec",
       "results": [
         {
           "policyid": 1,

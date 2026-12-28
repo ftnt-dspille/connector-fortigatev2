@@ -62,7 +62,7 @@
       "case_meta": {
         "config": {
           "address": "http://198.51.100.107",
-          "port": "33949",
+          "port": "36999",
           "api_key": "REDACTED",
           "vdom": "root",
           "url_block_policy": "default",
@@ -79,7 +79,7 @@
         "result": null,
         "error": {
           "type": "ConnectorError",
-          "message": "The requested resource not found on server, please check input parameters. Response is : {\"http_method\":\"GET\",\"revision\":\"f0dcf03b61935bf1888264fe468c1e1e\",\"cli_error\":[],\"status\":\"error\",\"http_status\":404,\"vdom\":\"root\",\"path\":\"firewall\",\"name\":\"address\",\"action\":\"\",\"mkey\":\"mockpack-no-such-address\",\"serial\":\"id-f4ec8a6105a0\",\"version\":\"v7.4.14\",\"build\":2949}"
+          "message": "The requested resource not found on server, please check input parameters. Response is : {\"http_method\":\"GET\",\"revision\":\"b244e6cde6ea5c3a8b0076da547fbdee\",\"cli_error\":[],\"status\":\"error\",\"http_status\":404,\"vdom\":\"root\",\"path\":\"firewall\",\"name\":\"address\",\"action\":\"\",\"mkey\":\"mockpack-no-such-address\",\"serial\":\"id-f4ec8a6105a0\",\"version\":\"v7.4.14\",\"build\":2949}"
         }
       }
     }

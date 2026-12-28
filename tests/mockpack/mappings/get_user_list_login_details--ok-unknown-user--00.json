@@ -1,0 +1,108 @@
+{
+  "name": "get_user_list_login_details ok-unknown-user step 0",
+  "priority": 5,
+  "request": {
+    "method": "GET",
+    "urlPath": "/api/v2/cmdb/system/vdom",
+    "queryParameters": {
+      "vdom": {
+        "equalTo": "root"
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "http_method": "GET",
+      "size": 1,
+      "limit_reached": false,
+      "matched_count": 1,
+      "next_idx": 0,
+      "revision": "cff28f4d3b755a1f8e79c3d083b15e59",
+      "results": [
+        {
+          "name": "root",
+          "q_origin_key": "root",
+          "short-name": "root",
+          "vcluster-id": 0,
+          "flag": 0
+        }
+      ],
+      "vdom": "root",
+      "path": "system",
+      "name": "text-920f3cdb",
+      "action": "",
+      "status": "success",
+      "http_status": 200,
+      "serial": "id-f4ec8a6105a0",
+      "version": "v7.4.14",
+      "build": 2949
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "get_user_list_login_details",
+      "case": "ok-unknown-user",
+      "step": 0,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {
+          "vdom": "root"
+        },
+        "request_headers": {
+          "accept": "*/*"
+        },
+        "request_body": null
+      },
+      "case_meta": {
+        "config": {
+          "address": "http://198.51.100.107",
+          "port": "36999",
+          "api_key": "REDACTED",
+          "vdom": "root",
+          "url_block_policy": "default",
+          "app_block_policy": "default",
+          "verify_ssl": false
+        },
+        "params": {
+          "username": "person-ba80e2ed"
+        },
+        "variant": "normal",
+        "data_class": "tenant",
+        "note": "",
+        "result": {
+          "message": "Login details not found",
+          "response": {
+            "http_method": "GET",
+            "results": [],
+            "vdom": "root",
+            "device": "host-88cf9d6e",
+            "category": "event",
+            "subcategory": "system",
+            "start": 1,
+            "rows": 400,
+            "session_id": 28,
+            "completed": 100,
+            "percent_logs_processed": 100,
+            "total_lines": 0,
+            "now": 83940493,
+            "ready": true,
+            "status": "success",
+            "serial": "id-f4ec8a6105a0",
+            "version": "v7.4.14",
+            "build": 2949
+          }
+        },
+        "error": null
+      }
+    }
+  },
+  "scenarioName": "get_user_list_login_details--ok-unknown-user",
+  "requiredScenarioState": "Started",
+  "newScenarioState": "step-1"
+}

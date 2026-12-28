@@ -21,7 +21,7 @@
       "limit_reached": false,
       "matched_count": 96,
       "next_idx": 95,
-      "revision": "4203763c113d55cd8e2d43a9f51e19db",
+      "revision": "c781f366c46259cf89624184723da182",
       "results": [
         {
           "name": "text-d132d044",
@@ -2535,7 +2535,7 @@
           "helper": "auto",
           "iprange": "198.51.100.99",
           "fqdn": "",
-          "tcp-portrange": "8096 13378",
+          "tcp-portrange": "8083 8096 13378",
           "udp-portrange": "",
           "sctp-portrange": "",
           "tcp-halfclose-timer": 0,
@@ -2563,7 +2563,7 @@
           "helper": "auto",
           "iprange": "198.51.100.99",
           "fqdn": "",
-          "tcp-portrange": "5055 7878 8080 8096 8787 8989 9696 13378",
+          "tcp-portrange": "5055 7878 8080 8083 8096 8787 8989 9696 13378",
           "udp-portrange": "",
           "sctp-portrange": "",
           "tcp-halfclose-timer": 0,

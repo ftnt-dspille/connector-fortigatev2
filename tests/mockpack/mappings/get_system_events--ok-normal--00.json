@@ -62,7 +62,7 @@
       "case_meta": {
         "config": {
           "address": "http://198.51.100.107",
-          "port": "33949",
+          "port": "36999",
           "api_key": "REDACTED",
           "vdom": "root",
           "url_block_policy": "default",
@@ -85,11 +85,11 @@
           "subcategory": "system",
           "start": 1,
           "rows": 5,
-          "session_id": 10,
+          "session_id": 29,
           "completed": 100,
           "percent_logs_processed": 100,
           "total_lines": 0,
-          "now": 45506498,
+          "now": 83949208,
           "ready": true,
           "status": "success",
           "serial": "id-f4ec8a6105a0",

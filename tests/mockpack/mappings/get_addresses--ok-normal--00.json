@@ -62,7 +62,7 @@
       "case_meta": {
         "config": {
           "address": "http://198.51.100.107",
-          "port": "33949",
+          "port": "36999",
           "api_key": "REDACTED",
           "vdom": "root",
           "url_block_policy": "default",
@@ -77,11 +77,11 @@
         "note": "",
         "result": {
           "http_method": "GET",
-          "size": 54,
+          "size": 57,
           "limit_reached": false,
-          "matched_count": 54,
-          "next_idx": 53,
-          "revision": "f0dcf03b61935bf1888264fe468c1e1e",
+          "matched_count": 57,
+          "next_idx": 56,
+          "revision": "b244e6cde6ea5c3a8b0076da547fbdee",
           "results": [
             {
               "name": "text-b6d48798",
@@ -1854,7 +1854,7 @@
           {
             "path": "$.results",
             "kept": 50,
-            "total": 54
+            "total": 57
           }
         ]
       }

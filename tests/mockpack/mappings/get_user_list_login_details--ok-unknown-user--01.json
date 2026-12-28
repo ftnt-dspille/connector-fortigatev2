@@ -1,0 +1,65 @@
+{
+  "name": "get_user_list_login_details ok-unknown-user step 1",
+  "priority": 5,
+  "request": {
+    "method": "GET",
+    "urlPath": "/api/v2/log/host-88cf9d6e/event/system",
+    "queryParameters": {
+      "filter": {
+        "equalTo": "user=*person-ba80e2ed"
+      },
+      "vdom": {
+        "equalTo": "root"
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "http_method": "GET",
+      "results": [],
+      "vdom": "root",
+      "device": "host-88cf9d6e",
+      "category": "event",
+      "subcategory": "system",
+      "start": 1,
+      "rows": 400,
+      "session_id": 28,
+      "completed": 100,
+      "percent_logs_processed": 100,
+      "total_lines": 0,
+      "now": 83940493,
+      "ready": true,
+      "status": "success",
+      "serial": "id-f4ec8a6105a0",
+      "version": "v7.4.14",
+      "build": 2949
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "get_user_list_login_details",
+      "case": "ok-unknown-user",
+      "step": 1,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {
+          "filter": "user=*person-ba80e2ed",
+          "vdom": "root"
+        },
+        "request_headers": {
+          "accept": "*/*"
+        },
+        "request_body": null
+      }
+    }
+  },
+  "scenarioName": "get_user_list_login_details--ok-unknown-user",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}

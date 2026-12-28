@@ -1,0 +1,57 @@
+{
+  "name": "get_entries_from_edl err-404 step 1",
+  "priority": 5,
+  "request": {
+    "method": "GET",
+    "urlPath": "/api/v2/monitor/system/external-resource/entry-list",
+    "queryParameters": {
+      "mkey": {
+        "equalTo": "mockpack-no-such-edl"
+      },
+      "vdom": {
+        "equalTo": "root"
+      }
+    }
+  },
+  "response": {
+    "status": 404,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "http_method": "GET",
+      "status": "error",
+      "http_status": 404,
+      "vdom": "root",
+      "path": "system",
+      "name": "text-b605651a",
+      "action": "entry-list",
+      "serial": "id-f4ec8a6105a0",
+      "version": "v7.4.14",
+      "build": 2949
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "get_entries_from_edl",
+      "case": "err-404",
+      "step": 1,
+      "kind": "error",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {
+          "mkey": "mockpack-no-such-edl",
+          "vdom": "root"
+        },
+        "request_headers": {
+          "accept": "*/*"
+        },
+        "request_body": null
+      }
+    }
+  },
+  "scenarioName": "get_entries_from_edl--err-404",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}
