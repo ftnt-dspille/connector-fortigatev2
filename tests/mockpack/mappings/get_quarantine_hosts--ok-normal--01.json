@@ -1,0 +1,60 @@
+{
+  "name": "get_quarantine_hosts ok-normal step 1",
+  "priority": 5,
+  "request": {
+    "method": "GET",
+    "urlPath": "/api/v2/cmdb/user/quarantine",
+    "queryParameters": {
+      "vdom": {
+        "equalTo": "root"
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "http_method": "GET",
+      "revision": "cf0cfd36403751998c9c584921402a49",
+      "results": {
+        "quarantine": "enable",
+        "traffic-policy": "",
+        "firewall-groups": "",
+        "targets": []
+      },
+      "vdom": "root",
+      "path": "user",
+      "name": "text-5c305db1",
+      "action": "",
+      "status": "success",
+      "http_status": 200,
+      "serial": "id-f4ec8a6105a0",
+      "version": "v7.4.14",
+      "build": 2949
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "get_quarantine_hosts",
+      "case": "ok-normal",
+      "step": 1,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {
+          "vdom": "root"
+        },
+        "request_headers": {
+          "accept": "*/*"
+        },
+        "request_body": null
+      }
+    }
+  },
+  "scenarioName": "get_quarantine_hosts--ok-normal",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}

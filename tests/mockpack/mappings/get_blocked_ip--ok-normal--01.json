@@ -1,0 +1,53 @@
+{
+  "name": "get_blocked_ip ok-normal step 1",
+  "priority": 5,
+  "request": {
+    "method": "GET",
+    "urlPath": "/api/v2/monitor/user/banned/select",
+    "queryParameters": {
+      "vdom": {
+        "equalTo": "root"
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "http_method": "GET",
+      "results": [],
+      "vdom": "root",
+      "path": "user",
+      "name": "text-0261471f",
+      "action": "select",
+      "status": "success",
+      "serial": "id-f4ec8a6105a0",
+      "version": "v7.4.14",
+      "build": 2949
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "get_blocked_ip",
+      "case": "ok-normal",
+      "step": 1,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {
+          "vdom": "root"
+        },
+        "request_headers": {
+          "accept": "*/*"
+        },
+        "request_body": null
+      }
+    }
+  },
+  "scenarioName": "get_blocked_ip--ok-normal",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}

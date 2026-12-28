@@ -1,0 +1,110 @@
+{
+  "name": "get_blocked_applications ok-normal step 2",
+  "priority": 5,
+  "request": {
+    "method": "GET",
+    "urlPath": "/api/v2/cmdb/application/list/default",
+    "queryParameters": {
+      "vdom": {
+        "equalTo": "root"
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "http_method": "GET",
+      "size": 4,
+      "limit_reached": false,
+      "matched_count": 1,
+      "next_idx": 1,
+      "revision": "b4bb893bb68b52668fc598e9f34846aa",
+      "results": [
+        {
+          "name": "default",
+          "q_origin_key": "default",
+          "comment": "text-27ed3e49",
+          "replacemsg-group": "",
+          "extended-log": "disable",
+          "other-application-action": "pass",
+          "app-replacemsg": "enable",
+          "other-application-log": "disable",
+          "enforce-default-app-port": "disable",
+          "force-inclusion-ssl-di-sigs": "disable",
+          "unknown-application-action": "pass",
+          "unknown-application-log": "disable",
+          "p2p-block-list": "",
+          "deep-app-inspection": "enable",
+          "options": "allow-dns",
+          "entries": [
+            {
+              "id": 1,
+              "q_origin_key": 1,
+              "risk": [],
+              "category": [],
+              "application": [],
+              "protocols": "all",
+              "vendor": "all",
+              "technology": "all",
+              "behavior": "all",
+              "popularity": "1 2 3 4 5",
+              "exclusion": [],
+              "parameters": [],
+              "action": "pass",
+              "log": "enable",
+              "log-packet": "disable",
+              "rate-count": 0,
+              "rate-duration": 60,
+              "rate-mode": "continuous",
+              "rate-track": "none",
+              "session-ttl": 0,
+              "shaper": "",
+              "shaper-reverse": "",
+              "per-ip-shaper": "",
+              "quarantine": "none",
+              "quarantine-expiry": "5m",
+              "quarantine-log": "enable"
+            }
+          ],
+          "control-default-network-services": "disable",
+          "default-network-services": []
+        }
+      ],
+      "vdom": "root",
+      "path": "application",
+      "name": "text-ebe566c7",
+      "action": "",
+      "mkey": "default",
+      "status": "success",
+      "http_status": 200,
+      "serial": "id-f4ec8a6105a0",
+      "version": "v7.4.14",
+      "build": 2949
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "get_blocked_applications",
+      "case": "ok-normal",
+      "step": 2,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {
+          "vdom": "root"
+        },
+        "request_headers": {
+          "accept": "*/*"
+        },
+        "request_body": null
+      }
+    }
+  },
+  "scenarioName": "get_blocked_applications--ok-normal",
+  "requiredScenarioState": "step-2",
+  "newScenarioState": "step-3"
+}

@@ -1,0 +1,188 @@
+{
+  "name": "get_service_groups ok-normal step 1",
+  "priority": 5,
+  "request": {
+    "method": "GET",
+    "urlPath": "/api/v2/cmdb/firewall.service/group",
+    "queryParameters": {
+      "vdom": {
+        "equalTo": "root"
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "http_method": "GET",
+      "size": 4,
+      "limit_reached": false,
+      "matched_count": 4,
+      "next_idx": 3,
+      "revision": "2786d95d484f5fd18e5be363b7a08cc6",
+      "results": [
+        {
+          "name": "text-86047b4e",
+          "q_origin_key": "text-86047b4e",
+          "uuid": "9358683c-dbe7-56ad-aae7-458c85da7a8c",
+          "uuid-idx": 688,
+          "proxy": "disable",
+          "member": [
+            {
+              "name": "DNS",
+              "q_origin_key": "DNS"
+            },
+            {
+              "name": "text-f6e9119e",
+              "q_origin_key": "text-f6e9119e"
+            },
+            {
+              "name": "text-e58e3a30",
+              "q_origin_key": "text-e58e3a30"
+            },
+            {
+              "name": "text-daf79114",
+              "q_origin_key": "text-daf79114"
+            },
+            {
+              "name": "text-4c170993",
+              "q_origin_key": "text-4c170993"
+            },
+            {
+              "name": "SMTP",
+              "q_origin_key": "SMTP"
+            },
+            {
+              "name": "text-5b607485",
+              "q_origin_key": "text-5b607485"
+            }
+          ],
+          "comment": "",
+          "color": 0,
+          "fabric-object": "disable"
+        },
+        {
+          "name": "text-192be904",
+          "q_origin_key": "text-192be904",
+          "uuid": "id-dff6f9b216d1",
+          "uuid-idx": 691,
+          "proxy": "disable",
+          "member": [
+            {
+              "name": "text-7b35286d",
+              "q_origin_key": "text-7b35286d"
+            },
+            {
+              "name": "DNS",
+              "q_origin_key": "DNS"
+            },
+            {
+              "name": "HTTPS",
+              "q_origin_key": "HTTPS"
+            }
+          ],
+          "comment": "",
+          "color": 0,
+          "fabric-object": "disable"
+        },
+        {
+          "name": "text-d2bc0592",
+          "q_origin_key": "text-d2bc0592",
+          "uuid": "id-baf770f6859f",
+          "uuid-idx": 689,
+          "proxy": "disable",
+          "member": [
+            {
+              "name": "DNS",
+              "q_origin_key": "DNS"
+            },
+            {
+              "name": "HTTP",
+              "q_origin_key": "HTTP"
+            },
+            {
+              "name": "HTTPS",
+              "q_origin_key": "HTTPS"
+            }
+          ],
+          "comment": "",
+          "color": 0,
+          "fabric-object": "disable"
+        },
+        {
+          "name": "text-05e6d14a",
+          "q_origin_key": "text-05e6d14a",
+          "uuid": "3c396261-a61a-5af8-abbb-d537a1f70ba8",
+          "uuid-idx": 690,
+          "proxy": "disable",
+          "member": [
+            {
+              "name": "text-7b35286d",
+              "q_origin_key": "text-7b35286d"
+            },
+            {
+              "name": "DNS",
+              "q_origin_key": "DNS"
+            },
+            {
+              "name": "text-19394af3",
+              "q_origin_key": "text-19394af3"
+            },
+            {
+              "name": "LDAP",
+              "q_origin_key": "LDAP"
+            },
+            {
+              "name": "text-bf129aa7",
+              "q_origin_key": "text-bf129aa7"
+            },
+            {
+              "name": "text-6440160a",
+              "q_origin_key": "text-6440160a"
+            },
+            {
+              "name": "text-e0380d34",
+              "q_origin_key": "text-e0380d34"
+            }
+          ],
+          "comment": "",
+          "color": 0,
+          "fabric-object": "disable"
+        }
+      ],
+      "vdom": "root",
+      "path": "firewall.service",
+      "name": "text-24c15848",
+      "action": "",
+      "status": "success",
+      "http_status": 200,
+      "serial": "id-f4ec8a6105a0",
+      "version": "v7.4.14",
+      "build": 2949
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "get_service_groups",
+      "case": "ok-normal",
+      "step": 1,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {
+          "vdom": "root"
+        },
+        "request_headers": {
+          "accept": "application/json"
+        },
+        "request_body": null
+      }
+    }
+  },
+  "scenarioName": "get_service_groups--ok-normal",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}

@@ -1,0 +1,97 @@
+{
+  "request": {
+    "method": "GET",
+    "urlPath": "/__local/get_country_names/ok-normal"
+  },
+  "response": {
+    "status": 204
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "get_country_names",
+      "case": "ok-normal",
+      "step": 0,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": false,
+      "local": {
+        "reason": "the case ends inside the connector"
+      },
+      "case_meta": {
+        "config": {
+          "address": "http://198.51.100.107",
+          "port": "33949",
+          "api_key": "REDACTED",
+          "vdom": "root",
+          "url_block_policy": "default",
+          "app_block_policy": "default",
+          "verify_ssl": false
+        },
+        "params": {},
+        "variant": "normal",
+        "data_class": "tenant",
+        "note": "",
+        "result": [
+          "text-0de5b2a8",
+          "text-cada1952",
+          "text-669d7625",
+          "text-4dd2802c",
+          "text-25911792",
+          "text-7ec32e4e",
+          "text-1e1df736",
+          "text-213dea95",
+          "text-db63ba88",
+          "text-65eb5abd",
+          "text-587a4d1c",
+          "text-ef9c3503",
+          "text-d5aca1d9",
+          "text-26b5695c",
+          "text-b853a321",
+          "text-33700e62",
+          "text-74a72925",
+          "text-8b075266",
+          "text-5177d8d9",
+          "text-cb808941",
+          "text-25f30350",
+          "text-9c6ecbe7",
+          "text-98c0cd4c",
+          "text-4e910324",
+          "text-60ccf1d7",
+          "text-cab692c3",
+          "text-448299f4",
+          "text-3022e5cc",
+          "text-cefc15da",
+          "text-81d3b65c",
+          "text-323b535a",
+          "text-a0e9a3ae",
+          "text-187abe19",
+          "text-3abbc927",
+          "text-cda333cc",
+          "text-b551c31e",
+          "text-3b8f774d",
+          "text-88f4375c",
+          "text-1e33e0f0",
+          "text-535543d1",
+          "text-5a8ff7fe",
+          "text-fb901401",
+          "text-8b8a6c9e",
+          "text-54b6b82c",
+          "text-0d343aa2",
+          "text-6f55cba8",
+          "text-d9c4a87c",
+          "text-59e8acc5",
+          "text-20e61426",
+          "text-f2a81954"
+        ],
+        "error": null,
+        "result_truncated": [
+          {
+            "path": "$",
+            "kept": 50,
+            "total": 253
+          }
+        ]
+      }
+    }
+  }
+}

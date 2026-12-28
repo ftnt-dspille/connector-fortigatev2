@@ -1,0 +1,260 @@
+{
+  "name": "get_address_groups ok-normal step 1",
+  "priority": 5,
+  "request": {
+    "method": "GET",
+    "urlPath": "/api/v2/cmdb/firewall/addrgrp",
+    "queryParameters": {
+      "vdom": {
+        "equalTo": "root"
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "http_method": "GET",
+      "size": 5,
+      "limit_reached": false,
+      "matched_count": 5,
+      "next_idx": 4,
+      "revision": "e0abd08f907b58af8f4a7ce6bb2be7ff",
+      "results": [
+        {
+          "name": "text-ae4b8b5f",
+          "q_origin_key": "text-ae4b8b5f",
+          "type": "default",
+          "category": "default",
+          "uuid": "id-bd1113ab23c0",
+          "allow-routing": "disable",
+          "member": [
+            {
+              "name": "text-33986261",
+              "q_origin_key": "text-33986261"
+            },
+            {
+              "name": "text-626caf2e",
+              "q_origin_key": "text-626caf2e"
+            },
+            {
+              "name": "text-e6da4da2",
+              "q_origin_key": "text-e6da4da2"
+            },
+            {
+              "name": "text-3377b676",
+              "q_origin_key": "text-3377b676"
+            },
+            {
+              "name": "text-a31d23f8",
+              "q_origin_key": "text-a31d23f8"
+            },
+            {
+              "name": "text-39231df5",
+              "q_origin_key": "text-39231df5"
+            },
+            {
+              "name": "text-cc160750",
+              "q_origin_key": "text-cc160750"
+            },
+            {
+              "name": "text-c565c8a1",
+              "q_origin_key": "text-c565c8a1"
+            },
+            {
+              "name": "text-a23c0b48",
+              "q_origin_key": "text-a23c0b48"
+            },
+            {
+              "name": "text-9c0dc43f",
+              "q_origin_key": "text-9c0dc43f"
+            },
+            {
+              "name": "text-477246a5",
+              "q_origin_key": "text-477246a5"
+            },
+            {
+              "name": "text-d8d67857",
+              "q_origin_key": "text-d8d67857"
+            }
+          ],
+          "comment": "text-fa760700",
+          "exclude": "disable",
+          "exclude-member": [],
+          "color": 0,
+          "tagging": [],
+          "fabric-object": "disable"
+        },
+        {
+          "name": "text-c726983e",
+          "q_origin_key": "text-c726983e",
+          "type": "default",
+          "category": "default",
+          "uuid": "74499b43-a4d4-5d46-b1b7-07128c519f7f",
+          "allow-routing": "disable",
+          "member": [
+            {
+              "name": "text-1c82b23b",
+              "q_origin_key": "text-1c82b23b"
+            },
+            {
+              "name": "text-c062104b",
+              "q_origin_key": "text-c062104b"
+            }
+          ],
+          "comment": "",
+          "exclude": "disable",
+          "exclude-member": [],
+          "color": 0,
+          "tagging": [],
+          "fabric-object": "disable"
+        },
+        {
+          "name": "text-813c9487",
+          "q_origin_key": "text-813c9487",
+          "type": "default",
+          "category": "default",
+          "uuid": "84533036-6019-5f78-a83a-aee4af4f0231",
+          "allow-routing": "disable",
+          "member": [
+            {
+              "name": "text-2d42e24d",
+              "q_origin_key": "text-2d42e24d"
+            },
+            {
+              "name": "text-f3643fae",
+              "q_origin_key": "text-f3643fae"
+            },
+            {
+              "name": "text-a7fbfc63",
+              "q_origin_key": "text-a7fbfc63"
+            }
+          ],
+          "comment": "",
+          "exclude": "disable",
+          "exclude-member": [],
+          "color": 0,
+          "tagging": [],
+          "fabric-object": "disable"
+        },
+        {
+          "name": "text-7d805628",
+          "q_origin_key": "text-7d805628",
+          "type": "default",
+          "category": "default",
+          "uuid": "9f4860cf-2b2f-51bc-afdc-1de7d8c478d2",
+          "allow-routing": "disable",
+          "member": [
+            {
+              "name": "text-7a8b7849",
+              "q_origin_key": "text-7a8b7849"
+            },
+            {
+              "name": "text-c47a0842",
+              "q_origin_key": "text-c47a0842"
+            }
+          ],
+          "comment": "text-55cb5e89",
+          "exclude": "disable",
+          "exclude-member": [],
+          "color": 0,
+          "tagging": [],
+          "fabric-object": "disable"
+        },
+        {
+          "name": "text-cf6b3bef",
+          "q_origin_key": "text-cf6b3bef",
+          "type": "default",
+          "category": "default",
+          "uuid": "id-73aa7cd3332d",
+          "allow-routing": "disable",
+          "member": [
+            {
+              "name": "text-b933adae",
+              "q_origin_key": "text-b933adae"
+            },
+            {
+              "name": "text-33986261",
+              "q_origin_key": "text-33986261"
+            },
+            {
+              "name": "text-626caf2e",
+              "q_origin_key": "text-626caf2e"
+            },
+            {
+              "name": "text-e6da4da2",
+              "q_origin_key": "text-e6da4da2"
+            },
+            {
+              "name": "text-3377b676",
+              "q_origin_key": "text-3377b676"
+            },
+            {
+              "name": "text-a31d23f8",
+              "q_origin_key": "text-a31d23f8"
+            },
+            {
+              "name": "text-39231df5",
+              "q_origin_key": "text-39231df5"
+            },
+            {
+              "name": "text-cc160750",
+              "q_origin_key": "text-cc160750"
+            },
+            {
+              "name": "text-c565c8a1",
+              "q_origin_key": "text-c565c8a1"
+            },
+            {
+              "name": "text-a23c0b48",
+              "q_origin_key": "text-a23c0b48"
+            },
+            {
+              "name": "text-9c0dc43f",
+              "q_origin_key": "text-9c0dc43f"
+            }
+          ],
+          "comment": "",
+          "exclude": "disable",
+          "exclude-member": [],
+          "color": 0,
+          "tagging": [],
+          "fabric-object": "disable"
+        }
+      ],
+      "vdom": "root",
+      "path": "firewall",
+      "name": "text-72301bfb",
+      "action": "",
+      "status": "success",
+      "http_status": 200,
+      "serial": "id-f4ec8a6105a0",
+      "version": "v7.4.14",
+      "build": 2949
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "get_address_groups",
+      "case": "ok-normal",
+      "step": 1,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {
+          "vdom": "root"
+        },
+        "request_headers": {
+          "accept": "*/*"
+        },
+        "request_body": null
+      }
+    }
+  },
+  "scenarioName": "get_address_groups--ok-normal",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}

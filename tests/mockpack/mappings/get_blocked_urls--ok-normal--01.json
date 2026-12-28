@@ -1,0 +1,546 @@
+{
+  "name": "get_blocked_urls ok-normal step 1",
+  "priority": 5,
+  "request": {
+    "method": "GET",
+    "urlPath": "/api/v2/cmdb/webfilter/profile",
+    "queryParameters": {
+      "key": {
+        "equalTo": "name"
+      },
+      "pattern": {
+        "equalTo": "default"
+      },
+      "vdom": {
+        "equalTo": "root"
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "http_method": "GET",
+      "size": 4,
+      "limit_reached": false,
+      "matched_count": 1,
+      "next_idx": 0,
+      "revision": "08a03466279d5a698c8ad2d8e3282049",
+      "results": [
+        {
+          "name": "default",
+          "q_origin_key": "default",
+          "comment": "text-1fbf07ea",
+          "feature-set": "flow",
+          "replacemsg-group": "",
+          "options": "",
+          "https-replacemsg": "enable",
+          "web-flow-log-encoding": "utf-8",
+          "ovrd-perm": "",
+          "post-action": "normal",
+          "override": {
+            "ovrd-cookie": "REDACTED",
+            "ovrd-scope": "user",
+            "profile-type": "list",
+            "ovrd-dur-mode": "constant",
+            "ovrd-dur": "15m",
+            "profile-attribute": "Login-LAT-Service",
+            "ovrd-user-group": [],
+            "profile": []
+          },
+          "web": {
+            "bword-threshold": 10,
+            "bword-table": 0,
+            "urlfilter-table": 0,
+            "content-header-list": 0,
+            "blocklist": "disable",
+            "allowlist": "",
+            "safe-search": "",
+            "youtube-restrict": "none",
+            "vimeo-restrict": "",
+            "log-search": "disable",
+            "keyword-match": []
+          },
+          "ftgd-wf": {
+            "options": "",
+            "exempt-quota": "g21",
+            "ovrd": "",
+            "filters": [
+              {
+                "id": 1,
+                "q_origin_key": 1,
+                "category": 0,
+                "action": "block",
+                "warn-duration": "5m",
+                "auth-usr-grp": [],
+                "log": "enable",
+                "override-replacemsg": "",
+                "warning-prompt": "per-category",
+                "warning-duration-type": "timeout"
+              },
+              {
+                "id": 2,
+                "q_origin_key": 2,
+                "category": 2,
+                "action": "block",
+                "warn-duration": "5m",
+                "auth-usr-grp": [],
+                "log": "enable",
+                "override-replacemsg": "",
+                "warning-prompt": "per-category",
+                "warning-duration-type": "timeout"
+              },
+              {
+                "id": 3,
+                "q_origin_key": 3,
+                "category": 7,
+                "action": "block",
+                "warn-duration": "5m",
+                "auth-usr-grp": [],
+                "log": "enable",
+                "override-replacemsg": "",
+                "warning-prompt": "per-category",
+                "warning-duration-type": "timeout"
+              },
+              {
+                "id": 4,
+                "q_origin_key": 4,
+                "category": 8,
+                "action": "block",
+                "warn-duration": "5m",
+                "auth-usr-grp": [],
+                "log": "enable",
+                "override-replacemsg": "",
+                "warning-prompt": "per-category",
+                "warning-duration-type": "timeout"
+              },
+              {
+                "id": 5,
+                "q_origin_key": 5,
+                "category": 9,
+                "action": "block",
+                "warn-duration": "5m",
+                "auth-usr-grp": [],
+                "log": "enable",
+                "override-replacemsg": "",
+                "warning-prompt": "per-category",
+                "warning-duration-type": "timeout"
+              },
+              {
+                "id": 6,
+                "q_origin_key": 6,
+                "category": 11,
+                "action": "block",
+                "warn-duration": "5m",
+                "auth-usr-grp": [],
+                "log": "enable",
+                "override-replacemsg": "",
+                "warning-prompt": "per-category",
+                "warning-duration-type": "timeout"
+              },
+              {
+                "id": 7,
+                "q_origin_key": 7,
+                "category": 13,
+                "action": "block",
+                "warn-duration": "5m",
+                "auth-usr-grp": [],
+                "log": "enable",
+                "override-replacemsg": "",
+                "warning-prompt": "per-category",
+                "warning-duration-type": "timeout"
+              },
+              {
+                "id": 8,
+                "q_origin_key": 8,
+                "category": 14,
+                "action": "block",
+                "warn-duration": "5m",
+                "auth-usr-grp": [],
+                "log": "enable",
+                "override-replacemsg": "",
+                "warning-prompt": "per-category",
+                "warning-duration-type": "timeout"
+              },
+              {
+                "id": 9,
+                "q_origin_key": 9,
+                "category": 15,
+                "action": "block",
+                "warn-duration": "5m",
+                "auth-usr-grp": [],
+                "log": "enable",
+                "override-replacemsg": "",
+                "warning-prompt": "per-category",
+                "warning-duration-type": "timeout"
+              },
+              {
+                "id": 10,
+                "q_origin_key": 10,
+                "category": 16,
+                "action": "block",
+                "warn-duration": "5m",
+                "auth-usr-grp": [],
+                "log": "enable",
+                "override-replacemsg": "",
+                "warning-prompt": "per-category",
+                "warning-duration-type": "timeout"
+              },
+              {
+                "id": 11,
+                "q_origin_key": 11,
+                "category": 26,
+                "action": "block",
+                "warn-duration": "5m",
+                "auth-usr-grp": [],
+                "log": "enable",
+                "override-replacemsg": "",
+                "warning-prompt": "per-category",
+                "warning-duration-type": "timeout"
+              },
+              {
+                "id": 12,
+                "q_origin_key": 12,
+                "category": 57,
+                "action": "block",
+                "warn-duration": "5m",
+                "auth-usr-grp": [],
+                "log": "enable",
+                "override-replacemsg": "",
+                "warning-prompt": "per-category",
+                "warning-duration-type": "timeout"
+              },
+              {
+                "id": 13,
+                "q_origin_key": 13,
+                "category": 61,
+                "action": "block",
+                "warn-duration": "5m",
+                "auth-usr-grp": [],
+                "log": "enable",
+                "override-replacemsg": "",
+                "warning-prompt": "per-category",
+                "warning-duration-type": "timeout"
+              },
+              {
+                "id": 14,
+                "q_origin_key": 14,
+                "category": 63,
+                "action": "block",
+                "warn-duration": "5m",
+                "auth-usr-grp": [],
+                "log": "enable",
+                "override-replacemsg": "",
+                "warning-prompt": "per-category",
+                "warning-duration-type": "timeout"
+              },
+              {
+                "id": 15,
+                "q_origin_key": 15,
+                "category": 64,
+                "action": "block",
+                "warn-duration": "5m",
+                "auth-usr-grp": [],
+                "log": "enable",
+                "override-replacemsg": "",
+                "warning-prompt": "per-category",
+                "warning-duration-type": "timeout"
+              },
+              {
+                "id": 16,
+                "q_origin_key": 16,
+                "category": 65,
+                "action": "block",
+                "warn-duration": "5m",
+                "auth-usr-grp": [],
+                "log": "enable",
+                "override-replacemsg": "",
+                "warning-prompt": "per-category",
+                "warning-duration-type": "timeout"
+              },
+              {
+                "id": 18,
+                "q_origin_key": 18,
+                "category": 67,
+                "action": "block",
+                "warn-duration": "5m",
+                "auth-usr-grp": [],
+                "log": "enable",
+                "override-replacemsg": "",
+                "warning-prompt": "per-category",
+                "warning-duration-type": "timeout"
+              },
+              {
+                "id": 19,
+                "q_origin_key": 19,
+                "category": 83,
+                "action": "block",
+                "warn-duration": "5m",
+                "auth-usr-grp": [],
+                "log": "enable",
+                "override-replacemsg": "",
+                "warning-prompt": "per-category",
+                "warning-duration-type": "timeout"
+              },
+              {
+                "id": 20,
+                "q_origin_key": 20,
+                "category": 86,
+                "action": "block",
+                "warn-duration": "5m",
+                "auth-usr-grp": [],
+                "log": "enable",
+                "override-replacemsg": "",
+                "warning-prompt": "per-category",
+                "warning-duration-type": "timeout"
+              },
+              {
+                "id": 21,
+                "q_origin_key": 21,
+                "category": 88,
+                "action": "block",
+                "warn-duration": "5m",
+                "auth-usr-grp": [],
+                "log": "enable",
+                "override-replacemsg": "",
+                "warning-prompt": "per-category",
+                "warning-duration-type": "timeout"
+              },
+              {
+                "id": 22,
+                "q_origin_key": 22,
+                "category": 90,
+                "action": "block",
+                "warn-duration": "5m",
+                "auth-usr-grp": [],
+                "log": "enable",
+                "override-replacemsg": "",
+                "warning-prompt": "per-category",
+                "warning-duration-type": "timeout"
+              },
+              {
+                "id": 23,
+                "q_origin_key": 23,
+                "category": 91,
+                "action": "block",
+                "warn-duration": "5m",
+                "auth-usr-grp": [],
+                "log": "enable",
+                "override-replacemsg": "",
+                "warning-prompt": "per-category",
+                "warning-duration-type": "timeout"
+              },
+              {
+                "id": 24,
+                "q_origin_key": 24,
+                "category": 96,
+                "action": "block",
+                "warn-duration": "5m",
+                "auth-usr-grp": [],
+                "log": "enable",
+                "override-replacemsg": "",
+                "warning-prompt": "per-category",
+                "warning-duration-type": "timeout"
+              },
+              {
+                "id": 25,
+                "q_origin_key": 25,
+                "category": 98,
+                "action": "block",
+                "warn-duration": "5m",
+                "auth-usr-grp": [],
+                "log": "enable",
+                "override-replacemsg": "",
+                "warning-prompt": "per-category",
+                "warning-duration-type": "timeout"
+              },
+              {
+                "id": 26,
+                "q_origin_key": 26,
+                "category": 99,
+                "action": "block",
+                "warn-duration": "5m",
+                "auth-usr-grp": [],
+                "log": "enable",
+                "override-replacemsg": "",
+                "warning-prompt": "per-category",
+                "warning-duration-type": "timeout"
+              },
+              {
+                "id": 27,
+                "q_origin_key": 27,
+                "category": 1,
+                "action": "monitor",
+                "warn-duration": "5m",
+                "auth-usr-grp": [],
+                "log": "enable",
+                "override-replacemsg": "",
+                "warning-prompt": "per-category",
+                "warning-duration-type": "timeout"
+              },
+              {
+                "id": 28,
+                "q_origin_key": 28,
+                "category": 3,
+                "action": "monitor",
+                "warn-duration": "5m",
+                "auth-usr-grp": [],
+                "log": "enable",
+                "override-replacemsg": "",
+                "warning-prompt": "per-category",
+                "warning-duration-type": "timeout"
+              },
+              {
+                "id": 29,
+                "q_origin_key": 29,
+                "category": 4,
+                "action": "monitor",
+                "warn-duration": "5m",
+                "auth-usr-grp": [],
+                "log": "enable",
+                "override-replacemsg": "",
+                "warning-prompt": "per-category",
+                "warning-duration-type": "timeout"
+              },
+              {
+                "id": 30,
+                "q_origin_key": 30,
+                "category": 5,
+                "action": "monitor",
+                "warn-duration": "5m",
+                "auth-usr-grp": [],
+                "log": "enable",
+                "override-replacemsg": "",
+                "warning-prompt": "per-category",
+                "warning-duration-type": "timeout"
+              },
+              {
+                "id": 31,
+                "q_origin_key": 31,
+                "category": 6,
+                "action": "monitor",
+                "warn-duration": "5m",
+                "auth-usr-grp": [],
+                "log": "enable",
+                "override-replacemsg": "",
+                "warning-prompt": "per-category",
+                "warning-duration-type": "timeout"
+              },
+              {
+                "id": 32,
+                "q_origin_key": 32,
+                "category": 12,
+                "action": "monitor",
+                "warn-duration": "5m",
+                "auth-usr-grp": [],
+                "log": "enable",
+                "override-replacemsg": "",
+                "warning-prompt": "per-category",
+                "warning-duration-type": "timeout"
+              },
+              {
+                "id": 33,
+                "q_origin_key": 33,
+                "category": 59,
+                "action": "monitor",
+                "warn-duration": "5m",
+                "auth-usr-grp": [],
+                "log": "enable",
+                "override-replacemsg": "",
+                "warning-prompt": "per-category",
+                "warning-duration-type": "timeout"
+              },
+              {
+                "id": 34,
+                "q_origin_key": 34,
+                "category": 62,
+                "action": "monitor",
+                "warn-duration": "5m",
+                "auth-usr-grp": [],
+                "log": "enable",
+                "override-replacemsg": "",
+                "warning-prompt": "per-category",
+                "warning-duration-type": "timeout"
+              }
+            ],
+            "quota": [],
+            "max-quota-timeout": 300,
+            "rate-javascript-urls": "enable",
+            "rate-css-urls": "enable",
+            "rate-crl-urls": "enable"
+          },
+          "antiphish": {
+            "status": "disable",
+            "default-action": "exempt",
+            "check-uri": "disable",
+            "check-basic-auth": "disable",
+            "check-username-only": "disable",
+            "max-body-len": 1024,
+            "inspection-entries": [],
+            "custom-patterns": [],
+            "authentication": "domain-controller",
+            "domain-controller": "",
+            "ldap": ""
+          },
+          "wisp": "disable",
+          "wisp-servers": [],
+          "wisp-algorithm": "auto-learning",
+          "log-all-url": "disable",
+          "web-content-log": "enable",
+          "web-filter-activex-log": "enable",
+          "web-filter-command-block-log": "enable",
+          "web-filter-cookie-log": "REDACTED",
+          "web-filter-applet-log": "enable",
+          "web-filter-jscript-log": "enable",
+          "web-filter-js-log": "enable",
+          "web-filter-vbs-log": "enable",
+          "web-filter-unknown-log": "enable",
+          "web-filter-referer-log": "enable",
+          "web-filter-cookie-removal-log": "REDACTED",
+          "web-url-log": "enable",
+          "web-invalid-domain-log": "enable",
+          "web-ftgd-err-log": "enable",
+          "web-ftgd-quota-usage": "enable",
+          "extended-log": "disable",
+          "web-extended-all-action-log": "disable",
+          "web-antiphishing-log": "enable"
+        }
+      ],
+      "vdom": "root",
+      "path": "webfilter",
+      "name": "text-8a8c9c45",
+      "action": "",
+      "status": "success",
+      "http_status": 200,
+      "serial": "id-f4ec8a6105a0",
+      "version": "v7.4.14",
+      "build": 2949
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "get_blocked_urls",
+      "case": "ok-normal",
+      "step": 1,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {
+          "key": "name",
+          "pattern": "default",
+          "vdom": "root"
+        },
+        "request_headers": {
+          "accept": "*/*"
+        },
+        "request_body": null
+      }
+    }
+  },
+  "scenarioName": "get_blocked_urls--ok-normal",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}

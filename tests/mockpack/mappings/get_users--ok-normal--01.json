@@ -1,0 +1,122 @@
+{
+  "name": "get_users ok-normal step 1",
+  "priority": 5,
+  "request": {
+    "method": "GET",
+    "urlPath": "/api/v2/cmdb/user/local/",
+    "queryParameters": {
+      "vdom": {
+        "equalTo": "root"
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "http_method": "GET",
+      "size": 2,
+      "limit_reached": false,
+      "matched_count": 2,
+      "next_idx": 1,
+      "revision": "8b0e2e38084351e48405f9ae784c87b6",
+      "results": [
+        {
+          "name": "text-2d7229ab",
+          "q_origin_key": "text-2d7229ab",
+          "id": 16777218,
+          "status": "enable",
+          "type": "password",
+          "passwd": "REDACTED",
+          "ldap-server": "",
+          "radius-server": "",
+          "text-2b3f99bd": "",
+          "two-factor": "disable",
+          "two-factor-authentication": "",
+          "two-factor-notification": "",
+          "fortitoken": "",
+          "email-to": "",
+          "sms-server": "fortiguard",
+          "sms-custom-server": "",
+          "sms-phone": "",
+          "passwd-policy": "REDACTED",
+          "passwd-time": "REDACTED",
+          "authtimeout": 0,
+          "workstation": "",
+          "auth-concurrent-override": "disable",
+          "auth-concurrent-value": 0,
+          "ppk-secret": "REDACTED",
+          "ppk-identity": "",
+          "qkd-profile": "",
+          "username-sensitivity": "enable",
+          "history0": "",
+          "history1": ""
+        },
+        {
+          "name": "guest",
+          "q_origin_key": "guest",
+          "id": 16777217,
+          "status": "enable",
+          "type": "password",
+          "passwd": "REDACTED",
+          "ldap-server": "",
+          "radius-server": "",
+          "text-2b3f99bd": "",
+          "two-factor": "disable",
+          "two-factor-authentication": "",
+          "two-factor-notification": "",
+          "fortitoken": "",
+          "email-to": "",
+          "sms-server": "fortiguard",
+          "sms-custom-server": "",
+          "sms-phone": "",
+          "passwd-policy": "REDACTED",
+          "passwd-time": "REDACTED",
+          "authtimeout": 0,
+          "workstation": "",
+          "auth-concurrent-override": "disable",
+          "auth-concurrent-value": 0,
+          "ppk-secret": "REDACTED",
+          "ppk-identity": "",
+          "qkd-profile": "",
+          "username-sensitivity": "enable",
+          "history0": "",
+          "history1": ""
+        }
+      ],
+      "vdom": "root",
+      "path": "user",
+      "name": "local",
+      "action": "",
+      "status": "success",
+      "http_status": 200,
+      "serial": "id-f4ec8a6105a0",
+      "version": "v7.4.14",
+      "build": 2949
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "get_users",
+      "case": "ok-normal",
+      "step": 1,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {
+          "vdom": "root"
+        },
+        "request_headers": {
+          "accept": "*/*"
+        },
+        "request_body": null
+      }
+    }
+  },
+  "scenarioName": "get_users--ok-normal",
+  "requiredScenarioState": "step-1",
+  "newScenarioState": "step-2"
+}

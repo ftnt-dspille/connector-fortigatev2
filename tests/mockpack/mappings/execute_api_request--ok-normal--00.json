@@ -1,0 +1,91 @@
+{
+  "name": "execute_api_request ok-normal step 0",
+  "priority": 5,
+  "request": {
+    "method": "GET",
+    "urlPath": "/api/v2/monitor/system/status",
+    "queryParameters": {
+      "vdom": {
+        "equalTo": "root"
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "http_method": "GET",
+      "results": {
+        "model_name": "FortiGate",
+        "model_number": "91G",
+        "model": "FGT91G",
+        "hostname": "host-7b8275a6",
+        "log_disk_status": "available"
+      },
+      "vdom": "root",
+      "path": "system",
+      "name": "text-06dd53c3",
+      "status": "success",
+      "serial": "id-f4ec8a6105a0",
+      "version": "v7.4.14",
+      "build": 2949
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "execute_api_request",
+      "case": "ok-normal",
+      "step": 0,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {
+          "vdom": "root"
+        },
+        "request_headers": {
+          "accept": "*/*"
+        },
+        "request_body": null
+      },
+      "case_meta": {
+        "config": {
+          "address": "http://198.51.100.107",
+          "port": "33949",
+          "api_key": "REDACTED",
+          "vdom": "root",
+          "url_block_policy": "default",
+          "app_block_policy": "default",
+          "verify_ssl": false
+        },
+        "params": {
+          "endpoint": "/api/v2/monitor/system/status",
+          "method": "GET"
+        },
+        "variant": "normal",
+        "data_class": "tenant",
+        "note": "",
+        "result": {
+          "http_method": "GET",
+          "results": {
+            "model_name": "FortiGate",
+            "model_number": "91G",
+            "model": "FGT91G",
+            "hostname": "host-7b8275a6",
+            "log_disk_status": "available"
+          },
+          "vdom": "root",
+          "path": "system",
+          "name": "text-06dd53c3",
+          "status": "success",
+          "serial": "id-f4ec8a6105a0",
+          "version": "v7.4.14",
+          "build": 2949
+        },
+        "error": null
+      }
+    }
+  }
+}

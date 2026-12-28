@@ -1,0 +1,160 @@
+{
+  "name": "get_addresses ok-ipv6 step 0",
+  "priority": 5,
+  "request": {
+    "method": "GET",
+    "urlPath": "/api/v2/cmdb/system/vdom",
+    "queryParameters": {
+      "vdom": {
+        "equalTo": "root"
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "jsonBody": {
+      "http_method": "GET",
+      "size": 1,
+      "limit_reached": false,
+      "matched_count": 1,
+      "next_idx": 0,
+      "revision": "cff28f4d3b755a1f8e79c3d083b15e59",
+      "results": [
+        {
+          "name": "root",
+          "q_origin_key": "root",
+          "short-name": "root",
+          "vcluster-id": 0,
+          "flag": 0
+        }
+      ],
+      "vdom": "root",
+      "path": "system",
+      "name": "text-920f3cdb",
+      "action": "",
+      "status": "success",
+      "http_status": 200,
+      "serial": "id-f4ec8a6105a0",
+      "version": "v7.4.14",
+      "build": 2949
+    }
+  },
+  "metadata": {
+    "mockpack": {
+      "operation": "get_addresses",
+      "case": "ok-ipv6",
+      "step": 0,
+      "kind": "success",
+      "provenance": "recorded",
+      "auth": true,
+      "exchange": {
+        "query": {
+          "vdom": "root"
+        },
+        "request_headers": {
+          "accept": "*/*"
+        },
+        "request_body": null
+      },
+      "case_meta": {
+        "config": {
+          "address": "http://198.51.100.107",
+          "port": "33949",
+          "api_key": "REDACTED",
+          "vdom": "root",
+          "url_block_policy": "default",
+          "app_block_policy": "default",
+          "verify_ssl": false
+        },
+        "params": {
+          "address_category": "IPv6 Address"
+        },
+        "variant": "normal",
+        "data_class": "tenant",
+        "note": "",
+        "result": {
+          "http_method": "GET",
+          "size": 2,
+          "limit_reached": false,
+          "matched_count": 2,
+          "next_idx": 1,
+          "revision": "61b2328586135e2286f77ad592f77c79",
+          "results": [
+            {
+              "name": "all",
+              "q_origin_key": "all",
+              "uuid": "bc10453a-63e5-578b-b77b-16ed6f392d4e",
+              "type": "ipprefix",
+              "route-tag": 0,
+              "macaddr": [],
+              "sdn": "",
+              "ip6": "::/0",
+              "end-ip": "::",
+              "fqdn": "",
+              "country": "",
+              "cache-ttl": 0,
+              "color": 0,
+              "obj-id": "",
+              "list": [],
+              "tagging": [],
+              "comment": "",
+              "template": "",
+              "subnet-segment": [],
+              "host-type": "any",
+              "tenant": "",
+              "epg-name": "",
+              "sdn-tag": "",
+              "filter": "",
+              "sdn-addr-type": "private",
+              "fabric-object": "disable"
+            },
+            {
+              "name": "none",
+              "q_origin_key": "none",
+              "uuid": "id-9711acbdc6ae",
+              "type": "ipprefix",
+              "route-tag": 0,
+              "macaddr": [],
+              "sdn": "",
+              "ip6": "::/128",
+              "end-ip": "::",
+              "fqdn": "",
+              "country": "",
+              "cache-ttl": 0,
+              "color": 0,
+              "obj-id": "",
+              "list": [],
+              "tagging": [],
+              "comment": "",
+              "template": "",
+              "subnet-segment": [],
+              "host-type": "any",
+              "tenant": "",
+              "epg-name": "",
+              "sdn-tag": "",
+              "filter": "",
+              "sdn-addr-type": "private",
+              "fabric-object": "disable"
+            }
+          ],
+          "vdom": "root",
+          "path": "firewall",
+          "name": "text-a6bb0821",
+          "action": "",
+          "status": "success",
+          "http_status": 200,
+          "serial": "id-f4ec8a6105a0",
+          "version": "v7.4.14",
+          "build": 2949
+        },
+        "error": null
+      }
+    }
+  },
+  "scenarioName": "get_addresses--ok-ipv6",
+  "requiredScenarioState": "Started",
+  "newScenarioState": "step-1"
+}
